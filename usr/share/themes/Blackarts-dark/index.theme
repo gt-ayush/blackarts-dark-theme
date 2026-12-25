@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Blackarts-dark
+Type=X-GNOME-Metatheme
+Comment=Blackarts dark theme
+
+[X-GNOME-Metatheme]
+GtkTheme=Blackarts-dark
+MetacityTheme=Spidey
+IconTheme=matefaenzadark
+GtkColorScheme=base_color:#303030,fg_color:#ffffff,tooltip_fg_color:#ffffff,selected_bg_color:#3f51b5,selected_fg_color:#ffffff,text_color:#ffffff,bg_color:#212121,insensitive_bg_color:#424242,tooltip_bg_color:#2c2c2c,link_color:#64b5f6
+CursorTheme=Premium
+CursorSize=24
+NotificationTheme=standard
