@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "gt-ayush@outlook.com, guptaayush12347@gmail.com",
+                "Name": "Ayush Kumar Gupta"
+            }
+        ],
+        "Category": "",
+        "Description": "Blackarts Dark theme",
+        "Id": "blackartsdark.desktop",
+        "License": "GPLv2+",
+        "Name": "Blackarts Dark",
+        "Website": "https://blackartslinux.org"
+    },
+    "X-Plasma-API": "5.0"
+}
