@@ -1,0 +1,124 @@
+style "theme-panel" {
+
+  ythickness = 0
+
+  bg[NORMAL] = "#212121"
+  bg[ACTIVE] = "#303F9F"
+  bg[PRELIGHT] = "#424242"
+  bg[SELECTED] = @selected_bg_color
+
+  fg[NORMAL] = "#FFFFFF"
+  fg[PRELIGHT] = "#FFFFFF"
+  fg[ACTIVE] = "#FFFFFF"
+  fg[SELECTED] = "#FFFFFF"
+
+  text[NORMAL] = "#FFFFFF"
+  text[PRELIGHT] = "#FFFFFF"
+  text[ACTIVE] = "#FFFFFF"
+  text[SELECTED] = "#FFFFFF"
+
+  engine "murrine" {
+    lightborder_shade = 1.0
+    border_shades = { 0.7, 0.7 }
+    roundness = 1
+    gradient_shades = {1.2,1.1,1.1,0.90}
+    glowstyle = 0
+    glazestyle = 0
+    textstyle = 1
+    highlight_shade = 1.0
+    text_shade = 0.2
+  }
+}
+
+style "panelbar" {
+
+  fg[NORMAL] = "#FFFFFF"
+  fg[ACTIVE] = "#FFFFFF"
+  fg[PRELIGHT] = "#FFFFFF"
+  fg[SELECTED] = "#FFFFFF"
+
+  bg[SELECTED] = "#3F51B5"
+
+  engine "murrine" {}
+}
+
+style "panelbuttons" {
+
+  xthickness = 4
+  ythickness = 3
+
+  engine "murrine" {
+    lightborder_shade = 1.5
+    border_shades = { 0.6, 0.6 }
+  }
+}
+
+style "theme-panel-text" {
+
+  fg[NORMAL] = "#FFFFFF"
+  fg[PRELIGHT] = @selected_fg_color
+  fg[ACTIVE] = "#FFFFFF"
+
+  text[NORMAL] = "#FFFFFF"
+  text[PRELIGHT] = @selected_fg_color
+  text[ACTIVE] = "#FFFFFF"
+
+  engine "murrine" {
+    textstyle = 1
+    text_shade = 0.2
+  }
+}
+
+style "panel-entry" {
+
+  fg[NORMAL] = @text_color
+  fg[PRELIGHT] = @text_color
+  fg[ACTIVE] = @text_color
+  fg[SELECTED] = @text_color
+  fg[INSENSITIVE] = @text_color
+
+  text[NORMAL] = @text_color
+
+  base[NORMAL] = "#303030"
+  base[ACTIVE] = "#3F51B5"
+  base[PRELIGHT] = "#424242"
+  base[SELECTED] = @selected_bg_color
+  base[INSENSITIVE] = "#616161"
+
+  engine "murrine" {
+    textstyle = 1
+    text_shade = 0.2
+  }
+}
+
+style "theme-panel-menu" {
+
+  bg[NORMAL] = "#212121"
+  bg[ACTIVE] = "#3F51B5"
+  bg[PRELIGHT] = "#424242"
+  bg[SELECTED] = @selected_bg_color
+
+  fg[NORMAL] = "#FFFFFF"
+  fg[ACTIVE] = "#FFFFFF"
+  fg[PRELIGHT] = "#FFFFFF"
+  fg[SELECTED] = "#FFFFFF"
+
+  text[NORMAL] = "#FFFFFF"
+  text[ACTIVE] = "#FFFFFF"
+  text[PRELIGHT] = "#FFFFFF"
+  text[SELECTED] = "#FFFFFF"
+
+  engine "murrine" {
+    textstyle = 1
+    text_shade = 0.2
+  }
+}
+
+widget_class "*Panel*" style "theme-panel"
+widget_class "*PanelApplet*" style "theme-panel"
+widget_class "*fast-user-switch*" style "theme-panel"
+widget_class "*Panel*" style "panelbar"
+widget_class "*Panel*" style "panelbuttons"
+widget_class "*Panel*" style "theme-panel-text"
+widget_class "*Panel*" style "panel-entry"
+widget_class "*Panel*" style "theme-panel-menu"
