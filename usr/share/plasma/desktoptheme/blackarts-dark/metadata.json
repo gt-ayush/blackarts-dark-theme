@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "gt-ayush@outlook.com, guptaayush12347@gmail.com",
+                "Name": "Ayush Kumar Gupta"
+            }
+        ],
+        "Category": "",
+        "Description": "Blackarts Dark Plasma theme",
+        "EnabledByDefault": true,
+        "Id": "blackarts-dark",
+        "License": "LGPL",
+        "Name": "Blackarts Dark",
+        "Version": "1.0.0",
+        "Website": "https://blackartslinux.org"
+    },
+    "X-Plasma-API": "5.0"
+}
