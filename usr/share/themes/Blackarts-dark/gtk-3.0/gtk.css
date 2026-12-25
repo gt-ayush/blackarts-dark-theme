@@ -1,0 +1,118 @@
+* {
+  background-clip: padding-box;
+  -GtkToolButton-icon-spacing: 4;
+  -GtkTextView-error-underline-color: #DB4437;
+  -GtkScrolledWindow-scrollbar-spacing: 0;
+  -GtkToolItemGroup-expander-size: 11;
+  -GtkTreeView-expander-size: 11;
+  -GtkTreeView-horizontal-separator: 4;
+  -GtkWidget-text-handle-width: 20;
+  -GtkWidget-text-handle-height: 20;
+  -GtkDialog-button-spacing: 4;
+  -GtkDialog-action-area-border: 0;
+  outline-color: rgba(255, 255, 255, 0.3);
+  outline-style: dashed;
+  outline-offset: -3px;
+  outline-width: 1px;
+  -gtk-outline-radius: 2px; }
+
+.background {
+  color: #FFFFFF;
+  background-color: #212121; }
+
+*:disabled {
+  -gtk-icon-effect: dim; }
+
+.gtkstyle-fallback {
+  background-color: #212121;
+  color: #FFFFFF; }
+  .gtkstyle-fallback:hover {
+    background-color: #424242;
+    color: #FFFFFF; }
+  .gtkstyle-fallback:active {
+    background-color: #1a1a1a;
+    color: #FFFFFF; }
+  .gtkstyle-fallback:disabled {
+    background-color: #616161;
+    color: #B0B0B0; }
+  .gtkstyle-fallback:selected {
+    background-color: #3F51B5;
+    color: #FFFFFF; }
+
+view, .view, entry, .entry {
+/*  color: #eaeaea;
+  background: rgba(20%,20%,20%,0.14); */
+  caret-color: #FFFFFF;
+}
+
+/*hide carot when window is not selected*/
+/*do NOT use .view to avoid creating caja desktop flashes*/
+/*works in gedit, pluma, etc*/
+
+.button {
+  background-color: #3F51B5;
+  color: #FFFFFF;
+  border-color: #303F9F; }
+  .button:hover {
+    background-color: #5C6BC0;
+    color: #FFFFFF; }
+  .button:active {
+    background-color: #303F9F;
+    color: #FFFFFF; }
+  .button:disabled {
+    background-color: #616161;
+    color: #B0B0B0; }
+
+.entry, .spinbutton, .combobox {
+  background-color: #303030;
+  color: #FFFFFF;
+  border-color: #616161; }
+  .entry:focus, .spinbutton:focus, .combobox:focus {
+    border-color: #3F51B5; }
+
+.checkbutton, .radiobutton {
+  color: #FFFFFF; }
+  .checkbutton:active, .radiobutton:active {
+    background-color: #3F51B5;
+    color: #FFFFFF; }
+
+.notebook tab {
+  background-color: #303030;
+  color: #FFFFFF; }
+  .notebook tab:active {
+    background-color: #3F51B5;
+    color: #FFFFFF; }
+  .notebook tab:prelight {
+    background-color: #424242;
+    color: #FFFFFF; }
+
+.scale trough {
+  background-color: #424242; }
+.scale slider {
+  background-color: #3F51B5; }
+  .scale slider:active {
+    background-color: #FF4081; }
+
+.scrollbar trough {
+  background-color: #303030; }
+.scrollbar slider {
+  background-color: #616161; }
+  .scrollbar slider:active {
+    background-color: #9E9E9E; }
+
+.treeview.row:selected {
+  background-color: #3F51B5;
+  color: #FFFFFF; }
+
+.menu {
+  background-color: #212121;
+  color: #FFFFFF; }
+  .menuitem {
+    background-color: #212121;
+    color: #FFFFFF; }
+    .menuitem:active {
+      background-color: #3F51B5;
+      color: #FFFFFF; }
+    .menuitem:prelight {
+      background-color: #424242;
+      color: #FFFFFF; }
