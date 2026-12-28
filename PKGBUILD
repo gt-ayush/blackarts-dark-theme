@@ -1,6 +1,6 @@
 # Maintainer: Ayush Kumar Gupta <gt-ayush@outlook.com>
 pkgname=blackarts-dark-theme
-pkgver=$(date +"%Y%m%d")
+pkgver=1.0.0
 pkgrel=1
 pkgdesc="Blackarts dark theme"
 arch=('any')
@@ -11,5 +11,5 @@ sha256sums=()
 
 package() {
     install -dm755 "${pkgdir}/usr/share/themes"
-    cp -r "$startdir/usr/share/themes/"* "${pkgdir}/usr/share/themes/"
+    cp -a "$startdir/usr/share/themes/." "${pkgdir}/usr/share/themes/"
 }
