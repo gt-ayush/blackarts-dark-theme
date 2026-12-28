@@ -7,10 +7,9 @@ arch=('any')
 url="https://github.com/gt-ayush/blackarts-dark-theme"
 license=('GPL3')
 source=()
-sha256sums=('SKIP')
+sha256sums=()
 
 package() {
-    cd "$srcdir"
     install -dm755 "${pkgdir}/usr/share/themes"
-    cp -r usr/share/themes/* "${pkgdir}/usr/share/themes/"
+    cp -r "$startdir/usr/share/themes/"* "${pkgdir}/usr/share/themes/"
 }
