@@ -2,7 +2,7 @@ name: Build & Release Package
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, master ]
   workflow_dispatch:
 
 permissions:
@@ -62,7 +62,7 @@ jobs:
             echo "Creating new release $tag"
             gh release create "$tag" "${pkgs[@]}" \
               -R "$REPO" \
-              --target main \
+              --target "${{ github.ref_name }}" \
               --title "${first} ${pkgver}-${pkgrel}" \
               --notes "Automated build of ${first} from ${GITHUB_REPOSITORY}."
           fi
