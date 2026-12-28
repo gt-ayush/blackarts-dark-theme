@@ -21,7 +21,7 @@ jobs:
 
       - name: Install build dependencies
         run: |
-          pacman -Sy --noconfirm --needed base-devel git
+          pacman -Sy --noconfirm --needed base-devel git github-cli
 
       - name: Prepare non-root builder user
         run: |
